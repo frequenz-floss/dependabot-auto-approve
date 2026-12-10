@@ -73,7 +73,7 @@ runs:
     - name: Get dependency metadata
       id: metadata
       if: steps.check_dependabot.outputs.is_dependabot == 'true' && (github.event_name == 'pull_request' || github.event_name == 'pull_request_target')
-      uses: dependabot/fetch-metadata@v3
+      uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
       
     - name: Set dependency type for manual dispatch
       id: manual_metadata
